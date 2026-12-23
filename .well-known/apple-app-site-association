@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["799U9AR986.be.futsalbe.app"],
+        "components": [
+          {
+            "/": "/futsal-scores/app.html",
+            "comment": "Liens partagés depuis Futsal BE : ils ouvrent l'application quand elle est installée, sinon la page web."
+          }
+        ]
+      }
+    ]
+  }
+}
